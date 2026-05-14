@@ -1,0 +1,10 @@
+{
+  "name": "jack-v3",
+  "version": "3.0.0",
+  "dependencies": [
+    "portaudio",
+    "msgpack",
+    "spdlog",
+    "catch2"
+  ]
+}

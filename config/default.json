@@ -1,0 +1,22 @@
+{
+  "socket_path": "~/.jack/core.sock",
+  "piper_binary": "/usr/local/bin/piper",
+  "piper_model": "~/.jack/models/en_US-ryan-high.onnx",
+  "peers": {
+    "parakeet": {
+      "cmd": ["python3", "peers/parakeet/main.py"],
+      "model": "nvidia/parakeet-tdt-1.1b",
+      "enabled": true
+    },
+    "claude-api": {
+      "cmd": ["bun", "run", "peers/claude-api/src/index.ts"],
+      "enabled": true
+    }
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "vad_aggressiveness": 2,
+    "buffer_size": 512
+  },
+  "log_level": "info"
+}
